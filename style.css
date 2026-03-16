@@ -5,8 +5,18 @@ body {
     color: #333333; /* Metin rengi */
 }
 
-h1 {
+h1:hover {
+    animation: color-change 3s infinite;
     color: #00a800; /* Başlık rengi */
     font-size: 24px; /* Başlık yazı tipi boyutu */
     font-family: Georgia, serif; /* Başlıkta kullanılan yazı tipi ailesi */
+}
+@keyframes color-change {
+  0%   { color: blue; }
+  50%  { color: red; }
+  100% { color: blue; }
+}
+img,iframe{
+    display:block;
+    margin:20px,auto;
 }
